@@ -15,8 +15,8 @@
     { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Guest messages", "url": "/app?page=inbox", "icons": [{ "src": "/brand/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Calendar", "url": "/app?page=calendar", "icons": [{ "src": "/brand/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Supervision queue", "url": "/app?page=supervision", "icons": [{ "src": "/brand/icon-192.png", "sizes": "192x192" }] }
+    { "name": "Guest messages", "url": "/app?page=inbox&tab=messages", "icons": [{ "src": "/brand/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Calendar", "url": "/app?page=calendar&tab=calendar", "icons": [{ "src": "/brand/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Nova's drafts", "url": "/app?page=inbox&tab=drafts", "icons": [{ "src": "/brand/icon-192.png", "sizes": "192x192" }] }
   ]
 }
