@@ -1,0 +1,22 @@
+{
+  "name": "RoboHost",
+  "short_name": "RoboHost",
+  "description": "Your AI co-host: bookings, guests, cleaning and pricing in one app.",
+  "id": "/app",
+  "start_url": "/app?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0e0f13",
+  "theme_color": "#0e0f13",
+  "icons": [
+    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Guest messages", "url": "/app?page=inbox&tab=messages", "icons": [{ "src": "/brand/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Calendar", "url": "/app?page=calendar&tab=calendar", "icons": [{ "src": "/brand/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Nova's drafts", "url": "/app?page=inbox&tab=drafts", "icons": [{ "src": "/brand/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
