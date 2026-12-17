@@ -1,0 +1,66 @@
+# RoboHost
+
+> RoboHost is AI property management software (PMS) made in India, for India's homestays, villas, serviced flats and long-term rentals. Its AI co-host, Nova AI, drafts guest replies in the host's voice, keeps every booking on one calendar, prices nights from the host's rules and tracks Form C and GST deadlines, while the host stays in charge.
+
+Key facts:
+- What it is: AI property management software for India's homestays, villas and rentals. Web app at https://app.robohost.co.in; this site is https://robohost.co.in.
+- AI co-host: Nova AI drafts guest replies in the guest's language from the host's listing and answers about the home, checks each draft against the home's facts, and recognises 41 guest situations by urgency. Every property starts in review mode: nothing is sent until the host approves. Guest messages arrive through the booking-site connection or guest WhatsApp (Early access); Auto-Pilot above 90% confidence is Early access.
+- People: RoboHost's own operations team (RoboHost employees) is on duty 24 hours a day, 7 days a week. They work remotely: guest support on WhatsApp, approving Nova's drafts when the host asks, and guest coordination. On-site work (cleaning, key handover, repairs) stays with the host's caretaker and vendors.
+- Booking sites today: listing import from an Airbnb link and booked dates from any site's calendar (iCal) link, about every 15 minutes (Live). Full two-way connections to Airbnb, Booking.com and MakeMyTrip are built and in Early access.
+- Automation, by our own estimate (method at https://robohost.co.in/airbnb-automation): about 21% of a host's routine admin time with Live features, about 63% once Early access features are on.
+- Pricing (per property, GST extra): ₹2,999 a month billed monthly, or ₹1,999 a month on the yearly plan (billed ₹23,988 a year). 7-day free trial, no card, counted from when the first home is fully set up or 14 days after sign-up, whichever comes first. Every feature on both plans.
+- Built for India: rupee pricing, GST threshold tracking and GST invoices, Form C (now Form III) 24-hour clocks for foreign guests' arrival and departure, a state-by-state licence and NOC checklist, Indian festival pricing, Nova on WhatsApp for the host (Live; messages to guests and cleaners are Early access).
+- Honesty labels: every feature on this site is marked Live (works today), Early access (built, not yet switched on) or Coming soon (on the roadmap, not available). Please keep those labels when you describe RoboHost.
+- Company: Iraava Hospitality Private Limited, Ghaziabad, Uttar Pradesh, India. Contact: robohost.co@gmail.com.
+
+## Company
+
+- [Freedom for hosts, built in India](https://robohost.co.in/about): who makes RoboHost and how it labels features
+
+## Product
+
+- [Nova AI: an AI co-host for Airbnb and homestays](https://robohost.co.in/ai-co-host): Nova AI, RoboHost's AI co-host: how it learns a home, drafts with a confidence score and a facts check, marks 41 guest situations by urgency, and waits for approval; Live vs Early access
+- [AI property management software for short-term rentals and homestays](https://robohost.co.in/ai-property-management-software): what an AI PMS for short-term rentals is, what AI can safely do, a 10-question buyer's checklist and RoboHost's answers, each labelled Live or Early access
+- [Airbnb automation, job by job](https://robohost.co.in/airbnb-automation): how much of a host's routine admin RoboHost takes on, by our estimate: about 21% with Live features today, across 73 jobs; Early access features are built but not yet switched on and are not counted. An estimate by RoboHost with a published method, not measured time savings
+- [Questions to ask before you start](https://robohost.co.in/faq): direct answers, including what is not ready yet
+- [Everything RoboHost does, labelled honestly](https://robohost.co.in/features): every capability, each labelled Live, Early access or Coming soon
+- [One product, two ways to pay](https://robohost.co.in/pricing): ₹2,999/month or ₹1,999/month yearly, per property; 7-day free trial
+- [Property management software in India: what to look for](https://robohost.co.in/property-management-software-india): buyer's guide to property management software in India: what Indian hosts need, three kinds of software, dated rupee price table, where other tools are stronger
+- [What is coming next to RoboHost](https://robohost.co.in/roadmap): what is in Early access and Coming soon; not available yet
+
+## Compare
+
+- [RoboHost vs Guesty, for Indian hosts](https://robohost.co.in/compare/guesty): RoboHost vs Guesty: Guesty Lite $9 per listing a month + 1% per reservation (1 to 3 listings), Pro by quote, USD; RoboHost ₹2,999 or ₹1,999 per property a month, INR, GST invoices and Form C
+- [Hospitable vs Hostaway vs RoboHost, for Indian hosts](https://robohost.co.in/compare/hospitable): Hospitable vs Hostaway vs RoboHost for Indian hosts: Hospitable's published plans ($0 to $99 a month), Hostaway's quote-only pricing, AI replies, WhatsApp, MakeMyTrip, GST and Form C, where each is stronger, and a verdict by host type; checked 11 December 2026
+- [RoboHost vs Hostaway, for Indian hosts](https://robohost.co.in/compare/hostaway): RoboHost vs Hostaway for Indian hosts: Hostaway's quote-only pricing vs RoboHost's rupee price per property, India gaps (rupee billing, GST, Form C, MakeMyTrip), where Hostaway is stronger, switching checklist
+- [RoboHost vs Indian hotel software, for homestays](https://robohost.co.in/compare/indian-hotel-software): RoboHost vs eZee (Yanolja Cloud Solution), Stayflexi, Djubo, Hotelogix, eGlobe and Aiosell: published rupee prices with their conditions, MakeMyTrip, AI and WhatsApp, and where hotel software is stronger
+- [RoboHost vs a property manager](https://robohost.co.in/compare/property-manager): 15% to 25% property-manager commission against RoboHost's flat per-property price, the work a manager does that software does not, and the caretaker-plus-software setup
+- [RoboHost compared](https://robohost.co.in/compare): hub of side-by-side comparisons
+
+## Who it is for
+
+- [Tenants, leases and rent, beside your short stays](https://robohost.co.in/for/long-term-rentals): owners letting flats on 11-month leases, alone or beside short stays: tenants and leases, rent invoices 5 days before each due date, 60-day lease-end flag, leave-and-licence PDF signed by typed name (not Aadhaar e-Sign), last four Aadhaar digits only; WhatsApp rent reminders Early access; posting to rental portals Coming soon; RoboHost never collects rent
+- [Software for property managers who run homes for owners](https://robohost.co.in/for/property-managers): managers running 5-20+ homes for owners: one calendar, rosters, turnovers, repairs, owner statements, owner portal; same price per property, no volume discount
+- [Homestay management software, built for India](https://robohost.co.in/homestay-management-software): homestays, villas, guest houses and serviced flats: rooms and units, calendar links from every site, Form C clock, 11-state licence checklist, GST invoice or bill of supply; each feature labelled
+
+## Guides
+
+- [Airbnb co-hosting in India: what a co-host does and charges](https://robohost.co.in/guides/airbnb-co-hosting-india): what an Airbnb co-host does, Airbnb's permission levels and India payout limits, Co-Host Network not in India as of December 2026, the 15-25% fee range, and human co-host vs property manager vs AI co-host
+- [Airbnb pricing strategy in India: weekends, festivals and last-minute nights](https://robohost.co.in/guides/airbnb-pricing-strategy-india): method for pricing a short stay in India: comparable-listing base rate, floor and ceiling, weekend uplift, five festival periods, minimum stays, last-minute and length-of-stay discounts, commission, 90-day review; illustrative Goa villa example
+- [Form C for homestays and Airbnb hosts: reporting foreign guests](https://robohost.co.in/guides/form-c-for-homestays): Form III (formerly Form C) for foreign guests in India under the Immigration and Foreigners Act and Rules, 2025: who files, OCI cardholders, 24-hour arrival and departure reports, one-time portal registration, details to collect, penalty and the ₹50,000 compounding sum; what RoboHost tracks (Live) and what you still file
+- [GST on homestays and Airbnb income in India](https://robohost.co.in/guides/gst-on-homestays): GST for Indian homestay and Airbnb hosts: ₹20 lakh threshold (₹10 lakh in Manipur, Mizoram, Nagaland, Tripura), 5% without ITC up to ₹7,500 and 18% above since 22 Sept 2025, section 9(5) platform liability, TCS, residential rent exemption
+- [Homestay registration in India: state by state](https://robohost.co.in/guides/homestay-registration): homestay registration in India state by state (Delhi, Goa, Himachal Pradesh, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Rajasthan, Sikkim, Uttar Pradesh, Uttarakhand): scheme names, official portals, validity, fees and documents commonly asked, checked on official sites 11 December 2026
+- [How to start an Airbnb or homestay in India](https://robohost.co.in/guides/how-to-start-airbnb-in-india): 13 steps for a first-time host in India: society NOC, state homestay registration, guest register, Form III (formerly Form C) within 24 hours, GST and TDS, safety, listing, pricing, house rules, cleaning, booking sites, Airbnb's single host fee (15.5% for most hosts), messages and reviews; checklist table
+- [Sync Airbnb and Booking.com calendars without double bookings](https://robohost.co.in/guides/sync-airbnb-and-booking-com-calendars): iCal sync between Airbnb and Booking.com step by step, the sites' stated refresh intervals (Airbnb 3 hours, Booking.com two hours), why double bookings still happen, a troubleshooting table, and how RoboHost reads calendar links (Live) and closes sold dates (Early access)
+- [Guides for hosts in India](https://robohost.co.in/guides): hub of guides for Indian hosts
+
+## Company
+
+- [Contact](https://robohost.co.in/contact): how to reach RoboHost and its grievance officer
+- [Privacy policy](https://robohost.co.in/privacy)
+- [Terms of service](https://robohost.co.in/terms)
+- [Refund policy](https://robohost.co.in/refunds)
+
+## Optional
+
+- [Full text of every page](https://robohost.co.in/llms-full.txt)
