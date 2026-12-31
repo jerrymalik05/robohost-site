@@ -2,7 +2,7 @@
 
 > RoboHost is AI property management software (PMS) made in India, for India's homestays, villas, serviced flats and long-term rentals. Its AI co-host, Nova AI, drafts guest replies in the host's voice, keeps every booking on one calendar, prices nights from the host's rules and tracks Form C and GST deadlines, while the host stays in charge.
 
-Source: https://robohost.co.in. Generated 2026-12-29. Feature labels: [Live] works today, [Early access] built, not yet switched on, [Coming soon] not available yet.
+Source: https://robohost.co.in. Generated 2026-12-31. Feature labels: [Live] works today, [Early access] built, not yet switched on, [Coming soon] not available yet.
 
 ---
 
